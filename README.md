@@ -23,3 +23,4 @@ Credits
 • Tuxxego — Original creator of ModernBox M5
 • Manu — Initial 0.51.2 compatibility fixes
 • Oleg Kuvalda — Full rewrite from scratch, naval rework, optimization, plugin system, achievements & Ukrainian localization
+
