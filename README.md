@@ -20,9 +20,9 @@ A **rewritten-from-scratch**, optimized version of **ModernBox M5** for **WorldB
 
 ## Installation
 
-1. Install **NeoModLoader (NML)** for WorldBox 0.51.2+ (make sure you have the 0.51.2 NML compatibility patch).
+1. Install **NeoModLoader (NML)** for WorldBox 0.51.2+ 
 
-2. Download the latest release from [GameBanana](https://gamebanana.com) and extract the `M5_Modernfix_v1` folder into `WorldBox\Mods\`.
+2. Download the latest release from [GameBanana](https://gamebanana.com/mods/765963) or from GitHub **Releases**, and extract the `M5_Modernfix_v1` folder into `WorldBox\Mods\`.
 
 3. Launch WorldBox and wait for it to compile.
 
