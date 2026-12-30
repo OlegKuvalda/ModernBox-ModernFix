@@ -1,28 +1,25 @@
 ModernBox: ModernFix Edition (v1.0)
 
-Standalone, fully refactored, and optimized revival of ModernBox M5 built natively for WorldBox (v0.51.2+) on NeoModLoader (NML) — no NCMS or external dependencies required.
-Original mod by Tuxxego • Initial 0.51.2 port fixes by Manu • Full refactoring, naval overhaul & optimization by Oleg Kuvalda.
+A rewritten-from-scratch, optimized version of ModernBox M5 for WorldBox (v0.51.2+) running natively on NeoModLoader (NML) — no NCMS or external dependencies required.
 
-✨ Key Changes in v1.0
+Key Changes in v1.0
 
-• WorldBox 0.51.2+ Support: Runs natively on NeoModLoader (NML) with zero external dependencies.
-• Naval Fleet & Ships Rebuilt from Scratch: Fixed completely broken ships, ports, naval pathfinding, and warship combat AI—destroyers, aircraft carriers, and boats properly spawn, patrol, and engage enemies at sea.
-• Performance & Memory Overhaul: Removed duplicate Harmony patches, broken audio loops, and heavy full-map entity scans (saves 1.1+ GB RAM on large maps).
-• Independent Kingdom Progression & Working Setup Wizard: Every kingdom researches technologies and advances through eras independently, with properly applied development pace multipliers (Rapid, Standard, Slow, Realism) from the First-Time Setup Wizard.
-• All 4 Races Build Modern Cities & Skyscrapers: Elves, Dwarves, and Orcs properly construct modern architecture, skyscrapers, ports, and naval fleets alongside Humans.
-• Revamped Achievements & Auto-Save: Live progress tracker (Progress: X/5) with green highlight frames, permanent one-time gear rewards, and automatic background world backups (ModernBox_AutoSave).
-• Built-in Plugin System & Full EN/UA Localization: Dedicated Plugins tab supporting both beginner-friendly JSON + PNG add-ons and dynamic C# scripts inside Plugins\ (includes the default OlegKuvalda easter egg plugin — try renaming any unit to Oleg Kuvalda, plus preserved legacy Space Age sprites in GameResources for add-on creators).
+• Rebuilt from Scratch for 0.51.2+: Fully rewritten to eliminate severe bugs, crashes, and broken mechanics on the latest WorldBox update.
+• Working Ships & Naval Combat: Rebuilt ships, ports, and sea pathfinding from zero. Destroyers, carriers, and boats now properly spawn, patrol, and fight at sea.
+• Better Performance: Cleaned up duplicate Harmony patches and heavy map scans, saving 1.1+ GB of RAM on large worlds.
+• Independent Kingdom Tech: Each kingdom advances through eras (Renaissance to Hyperfuture) at its own pace. Development speed settings (Rapid, Standard, Slow, Realism) in the Setup Wizard now work properly.
+• All 4 Races Supported: Elves, Dwarves, and Orcs now build modern cities, skyscrapers, and fleets alongside Humans.
+• Achievements & Auto-Saves: Added live progress tracking (X/5), permanent gear rewards, and automatic world backups (ModernBox_AutoSave).
+• Plugin System & EN/UA Localization: Supports custom JSON+PNG add-ons and C# scripts in the Plugins\ folder. (Easter egg: try naming any unit Oleg Kuvalda).
 
-📦 Installation
+Installation
 
-1. Install NeoModLoader (NML) for WorldBox (v0.51.2+).
-2. Download M5_Modernfix_v1.zip from Releases or GameBanana.
-3. Extract the M5_Modernfix_v1 folder into WorldBox\Mods\.
-4. Launch WorldBox and enjoy!
+1. Install NeoModLoader (NML) for WorldBox 0.51.2+ (make sure you have the 0.51.2 NML compatibility patch).
+2. Download the latest release from GameBanana and extract the M5_Modernfix_v1 folder into WorldBox\Mods\.
+3. Launch WorldBox and wait for it to compile.
 
-🔒 Credits & Security
+Credits
 
-• Tuxxego — Original creator of ModernBox M5.
-• Manu — Initial 0.51.2 compatibility patches.
-• Oleg Kuvalda — Full refactoring, naval overhaul, bug fixes, optimization, plugin framework, achievements & Ukrainian localization.
-• 100% Open Source & Verified Clean: Every .cs script in Code\ is completely open and compiled locally by NeoModLoader at startup. Verified clean on VirusTotal (0/67 detections).
+• Tuxxego — Original creator of ModernBox M5
+• Manu — Initial 0.51.2 compatibility fixes
+• Oleg Kuvalda — Full rewrite from scratch, naval rework, optimization, plugin system, achievements & Ukrainian localization
